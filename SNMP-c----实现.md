@@ -112,7 +112,7 @@ SNMP应用程序实体之间的所有管理关系都是根据 SNMP 访问策略�
 与代理访问策略关联的 SNMP 代理称为 SNMP 代理代理
 ```
 
-![关系图.png](https://p0-xtjj-private.juejin.cn/tos-cn-i-73owjymdk6/72106a604bb84b8395c00aefa39aac86~tplv-73owjymdk6-jj-mark-v1:0:0:0:0:5o6Y6YeR5oqA5pyv56S-5Yy6IEAgeGN5eGluZXI=:q75.awebp?policy=eyJ2bSI6MywidWlkIjoiMjcwMDA1NjI4ODAzOTAwNiJ9&rk3s=e9ecf3d6&x-orig-authkey=f32326d3454f2ac7e96d3d06cdbb035152127018&x-orig-expires=1741507190&x-orig-sign=b6Yz4vr881CLODkRJ49SEcjvdEc%3D)
+
 
 ## 4协议规范
 
